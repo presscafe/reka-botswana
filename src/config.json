@@ -1,11 +1,11 @@
 {
   "contact": {
-    "whatsapp": "26772000000",
-    "whatsappDisplay": "+267 72 000 000",
+    "whatsapp": "26772487174",
+    "whatsappDisplay": "+267 72 487 174",
     "email": "hello@rekabotswana.co.bw",
     "responseTime": "within one working day (Mon–Sat)",
     "collectionPoint": "Gaborone — collection point confirmed per order",
-    "note": "PLACEHOLDER CONTACTS: replace contact.whatsapp, contact.whatsappDisplay and contact.email with the live business channels before public launch. See docs/decisions.md."
+    "note": "WhatsApp/phone is the live client channel (+267 72 487 174, provided 2026-11-15). email hello@rekabotswana.co.bw is a PLACEHOLDER — replace before public launch. See docs/decisions.md."
   },
   "ordering": {
     "collectionLabel": "Collect in Gaborone — free",

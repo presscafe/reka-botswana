@@ -58,13 +58,48 @@ content decisions.
   contracted.
 - **No superlatives, no therapy claims** in copy; moringa/honey/marula are
   food language only.
-- **Consumer Protection Act** cited without a year — sources conflict (1998
-  vs 2018); confirm against statute book pre-launch.
+- **Consumer Protection Act** — resolved 2026-11-15. The current Act is the
+  **Consumer Protection Act, 2018 (Act No. 5 of 2018)**, assented 27 Mar 2018,
+  brought into operation by S.I. 155 of 2019 (Botswana Laws, principal
+  legislation). It **repeals** the former Cap 42:07 (the 1998 Act) and
+  vests functions in the **Competition and Consumer Authority** (established
+  under the Competition Act, Cap 46:09). The site does not quote section
+  numbers or penalty figures; if legal copy is added later, cite Act 5 of
+  2018, not "Cap 42:07" (which is now the repealed Act's citation).
 - **Kalahari Honey**: real company, founder deceased 2021; supply status
   UNVERIFIED — our catalogue uses a fictional equivalent.
 - **Morama Crunch Bars**: no verified Botswana producer — concept SKU.
-- Contact details (`+267 7200 0000`, `hello@rekabotswana.co.bw`) are
-  placeholders.
+- WhatsApp `+267 72 487 174` is the live client channel (provided
+  2026-11-15). Email `hello@rekabotswana.co.bw` remains a PLACEHOLDER.
+- Former placeholder contact details (`+267 7200 0000`) were replaced by
+  the live client WhatsApp number on 2026-11-15.
+
+## VAT & Consumer Protection Act — resolution (2026-11-15, client asked for recommendation)
+
+**CPA.** Cite the **Consumer Protection Act, 2018 (Act No. 5 of 2018)**
+(assented 27 Mar 2018; S.I. 155 of 2019 commenced it; repeals the former
+Cap 42:07 "1998" Act). Enforced by the Competition and Consumer Authority.
+The site does not cite section numbers or penalties — keep it that way
+unless legal counsel drafts the copy. Sources: botswanalaws.com (principal
+legislation, Act 5 of 2018; S.I. 155 of 2019), africa-laws.org consolidated
+PDF, desailawgroup.co.bw (2018 firm note on Act 5 of 2018 repealing the
+1988/1998 cap).
+
+**VAT (recommendation applied).** Botswana standard VAT rate is **14%**
+(PwC Corporate Tax Summaries, reviewed 9 Jan 2026; re-enacted unchanged by
+the Value Added Tax Act, 2026 (No. 15 of 2026, gazetted 1 Jul 2026);
+zero-rated supplies include basic staples such as sorghum, maize meal,
+millet, beans, cooking oil, salt, LPG and sanitary products). Registration:
+mandatory above **BWP 1,000,000** annual taxable supplies, voluntary from
+**BWP 500,000** (PwC; doingbusiness.co.bw/BURS-aligned guides, checked
+2026-11-11). One 2026 secondary source (afriref.dev, updated 2026-08-10)
+mentions 2026 Act changes to registration thresholds and VAT on non-resident
+remote services from 1 Oct 2026 — not material to this catalogue, but the
+pin-point threshold should be confirmed with BURS/accountant before raising
+invoices. Copy applied: FAQ + footer say "VAT at the prevailing rate (14%,
+zero-rated staples excepted) reflected on VAT-registered makers' invoices" —
+we deliberately make **no** claim that listed prices are VAT-inclusive or
+inclusive-exclusive; that depends on each maker's registration status.
 
 ## Content surface
 
@@ -90,12 +125,52 @@ chocolate anchors are verified retail observations (Earth Vitamins ~P22/50 g;
 Sweet Sensations Kgeru P33/80 g; Kalahari Chocolates giftables P142–217).
 Alcohol (KBL/St Louis) and therapeutic-claim lanes deliberately excluded.
 
+## Phase 1 — SEO / verification hardening (2026-11-15, PR #2)
+
+- Sitemap: `gatsby-plugin-sitemap@5.25.0` emits `/sitemap/sitemap-index.xml`
+  (+ `sitemap-0.xml`); `static/robots.txt` points crawlers at it.
+- Head tags actually render now: `gatsby-plugin-react-helmet@5.25.0` was a
+  missing peer of react-helmet in this Gatsby 4 setup — before it, built HTML
+  contained zero `<title>`/meta/JSON-LD (the template had them; the plugin
+  never flushed them). Site-wide `Organization`/`WebSite` JSON-LD and
+  per-PDP `Product` JSON-LD (with BWP offer) now ship; 79 JSON-LD blocks
+  parse cleanly.
+- Absolute `og:image` (domain-anchored), `twitter:card`, og:type=product with
+  price meta, single source of truth in `src/helpers/seo.js`.
+- a11y: skip-to-content link, `<main id="main">`, `:focus-visible` gold ring,
+  `prefers-reduced-motion` support; below-fold images lazy+async; PDP gallery
+  eager with `fetchpriority=high`.
+- WhatsApp deep links centralised: `whatsAppLink()` in `src/helpers/seo.js`
+  strips non-digits (wa.me requirement); all call sites rewired.
+- `scripts/verify-build.js` (`npm run verify`): post-build contract —
+  asset refs, expected routes, PWA files, sitemap, forbidden strings,
+  JSON-LD parse. Netlify runs `gatsby build && npm run verify`; GitHub
+  Actions CI mirrors the same.
+
+## Phase 2 — production SEO hygiene (2026-11-15, PR #2)
+
+- Every content page now emits its own `<title>`, description, absolute
+  `og:url`, and `canonical`; cart/search/order-confirmation/404 are
+  `noindex,nofollow`; Layout provides the site-wide canonical/og:url
+  fallback (home).
+- journal/product templates: absolute `og:image`, `og:url`, canonical.
+- Footer carries a BWP/VAT invoice note (VAT reflected on maker invoice
+  where applicable — no inclusion/exclusion claim made).
+- `static/sw.js` bumped to `reka-v2`; unreferenced `static/support.png`
+  removed (was 504K).
+- `verify-build.js` now also enforces exactly one `<title>` per built
+  page and forbids literal "undefined" in rendered markup — the build
+  fails if either regresses.
+- Home canonical = site root; subpages get page-level canonicals
+  (react-helmet nesting: inner wins) — verified in built output.
+
 ## Verification status (as of commit)
 
-- `npm run build` passes (Gatsby 4, ~40 routes).
-- Serve smoke: `/`, `/shop`, `/cart`, `/about`, `/faq`, `/support`, `/journal`,
-  `/search`, `/order-confirmation`, all 12 PDPs, journal articles, `/404.html`,
-  `sw.js`, `site.webmanifest`, icons — all 200/301 as expected.
+- `npm run build` passes (Gatsby 4, 32 HTML pages / 31 routes).
+- `npm run verify` passes: assets, routes (incl. all 17 PDPs + journal),
+  sw.js/manifest/icons/_headers/netlify.toml, sitemap, 79 JSON-LD blocks.
+- Serve smoke: `/`, `/shop/`, `/sitemap/sitemap-index.xml`, `/robots.txt`,
+  PDP routes — all 200.
 - Not yet verified: offline behaviour in a real browser profile, service
   worker install/activation lifecycle, checkout WhatsApp deep-link on
   iOS/Android, screen-reader pass. PWABuilder/Lighthouse audit pending.

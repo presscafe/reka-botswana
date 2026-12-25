@@ -5,12 +5,22 @@ import Layout from '../components/Layout/Layout';
 import Banner from '../components/Banner';
 import Container from '../components/Container';
 import Config from '../config.json';
+import Helmet from 'react-helmet';
+import { absoluteUrl } from '../helpers/seo';
 
 const FaqPage = (props) => {
   const { contact, ordering, paymentMethods } = Config;
 
   return (
     <Layout>
+      <Helmet>
+        <title>FAQ — ordering, delivery, payment | Reka Botswana</title>
+        <meta name="description" content="Answers on ordering on WhatsApp, delivery across Botswana, payment methods, and made-to-order lead times." />
+        <meta property="og:title" content="FAQ — ordering, delivery, payment | Reka Botswana" />
+        <meta property="og:description" content="Answers on ordering on WhatsApp, delivery across Botswana, payment methods, and made-to-order lead times." />
+        <meta property="og:url" content={absoluteUrl('/faq')} />
+        <link rel="canonical" href={absoluteUrl('/faq')} />
+      </Helmet>
       <div className={styles.root}>
         <Banner
           maxWidth={'650px'}
@@ -99,9 +109,10 @@ const FaqPage = (props) => {
             <div className={styles.subSection}>
               <h3>Do prices include VAT?</h3>
               <p>
-                Prices are in Botswana Pula. VAT-registered sellers include VAT
-                in the displayed price; a VAT invoice is available on request
-                for corporate accounts.
+                Prices are in Botswana Pula. VAT-registered makers charge VAT
+                at the standard 14% rate (some basic food staples are
+                zero-rated); a VAT invoice is available on request for
+                corporate accounts.
               </p>
             </div>
           </div>
