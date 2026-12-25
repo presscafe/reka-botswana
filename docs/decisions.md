@@ -58,13 +58,48 @@ content decisions.
   contracted.
 - **No superlatives, no therapy claims** in copy; moringa/honey/marula are
   food language only.
-- **Consumer Protection Act** cited without a year — sources conflict (1998
-  vs 2018); confirm against statute book pre-launch.
+- **Consumer Protection Act** — resolved 2026-11-15. The current Act is the
+  **Consumer Protection Act, 2018 (Act No. 5 of 2018)**, assented 27 Mar 2018,
+  brought into operation by S.I. 155 of 2019 (Botswana Laws, principal
+  legislation). It **repeals** the former Cap 42:07 (the 1998 Act) and
+  vests functions in the **Competition and Consumer Authority** (established
+  under the Competition Act, Cap 46:09). The site does not quote section
+  numbers or penalty figures; if legal copy is added later, cite Act 5 of
+  2018, not "Cap 42:07" (which is now the repealed Act's citation).
 - **Kalahari Honey**: real company, founder deceased 2021; supply status
   UNVERIFIED — our catalogue uses a fictional equivalent.
 - **Morama Crunch Bars**: no verified Botswana producer — concept SKU.
-- Contact details (`+267 7200 0000`, `hello@rekabotswana.co.bw`) are
-  placeholders.
+- WhatsApp `+267 72 487 174` is the live client channel (provided
+  2026-11-15). Email `hello@rekabotswana.co.bw` remains a PLACEHOLDER.
+- Former placeholder contact details (`+267 7200 0000`) were replaced by
+  the live client WhatsApp number on 2026-11-15.
+
+## VAT & Consumer Protection Act — resolution (2026-11-15, client asked for recommendation)
+
+**CPA.** Cite the **Consumer Protection Act, 2018 (Act No. 5 of 2018)**
+(assented 27 Mar 2018; S.I. 155 of 2019 commenced it; repeals the former
+Cap 42:07 "1998" Act). Enforced by the Competition and Consumer Authority.
+The site does not cite section numbers or penalties — keep it that way
+unless legal counsel drafts the copy. Sources: botswanalaws.com (principal
+legislation, Act 5 of 2018; S.I. 155 of 2019), africa-laws.org consolidated
+PDF, desailawgroup.co.bw (2018 firm note on Act 5 of 2018 repealing the
+1988/1998 cap).
+
+**VAT (recommendation applied).** Botswana standard VAT rate is **14%**
+(PwC Corporate Tax Summaries, reviewed 9 Jan 2026; re-enacted unchanged by
+the Value Added Tax Act, 2026 (No. 15 of 2026, gazetted 1 Jul 2026);
+zero-rated supplies include basic staples such as sorghum, maize meal,
+millet, beans, cooking oil, salt, LPG and sanitary products). Registration:
+mandatory above **BWP 1,000,000** annual taxable supplies, voluntary from
+**BWP 500,000** (PwC; doingbusiness.co.bw/BURS-aligned guides, checked
+2026-11-11). One 2026 secondary source (afriref.dev, updated 2026-08-10)
+mentions 2026 Act changes to registration thresholds and VAT on non-resident
+remote services from 1 Oct 2026 — not material to this catalogue, but the
+pin-point threshold should be confirmed with BURS/accountant before raising
+invoices. Copy applied: FAQ + footer say "VAT at the prevailing rate (14%,
+zero-rated staples excepted) reflected on VAT-registered makers' invoices" —
+we deliberately make **no** claim that listed prices are VAT-inclusive or
+inclusive-exclusive; that depends on each maker's registration status.
 
 ## Content surface
 

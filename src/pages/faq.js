@@ -109,9 +109,10 @@ const FaqPage = (props) => {
             <div className={styles.subSection}>
               <h3>Do prices include VAT?</h3>
               <p>
-                Prices are in Botswana Pula. VAT-registered sellers include VAT
-                in the displayed price; a VAT invoice is available on request
-                for corporate accounts.
+                Prices are in Botswana Pula. VAT-registered makers charge VAT
+                at the standard 14% rate (some basic food staples are
+                zero-rated); a VAT invoice is available on request for
+                corporate accounts.
               </p>
             </div>
           </div>

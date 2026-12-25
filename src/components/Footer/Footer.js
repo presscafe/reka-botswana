@@ -94,8 +94,9 @@ const Footer = (prop) => {
               </div>
               <span>
                 © {new Date().getFullYear()} Reka Botswana. Prices in Botswana
-                Pula (BWP); VAT, where applicable, is reflected on the
-                maker's invoice. Makers are credited on each product page.
+                Pula (BWP); VAT at the prevailing rate (14% in 2026,
+                zero-rated staples excepted) is reflected on VAT-registered
+                makers' invoices. Makers are credited on each product page.
                 Built on the open-source Gatsby e-commerce theme by{' '}
                 <Button target={true} href="https://matterdesign.com.au/">
                   Matter Design

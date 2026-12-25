@@ -279,9 +279,10 @@ MOU. **No outreach has been made yet.**
 - "Carbon-neutral / plastic-free" — unless maker certifies; say "recyclable
   kraft" instead (we do).
 - VAT/pricing law specifics beyond "prices in pula; VAT invoices on request".
-- Consumer Protection Act **year/number** — sources conflict (1998 vs 2018);
-  the site now cites the Act without a year. Confirm commencement against the
-  statute book pre-launch.
+- Consumer Protection Act **year/number** — RESOLVED 2026-11-15 (see
+  docs/decisions.md "VAT & Consumer Protection Act — resolution"): cite the
+  Consumer Protection Act, 2018 (Act No. 5 of 2018, S.I. 155 of 2019), which
+  repeals the former Cap 42:07 "1998" Act.
 - Kalahari Honey volume/jobs figures (2019–2021 press; founder deceased
   2021-08; current ownership UNVERIFIED).
 - Export share / import ratios ("65% from South Africa" — weak source).
@@ -331,7 +332,7 @@ MOU. **No outreach has been made yet.**
 14. creationafricabotswana.com — Creation Africa Botswana Cohort 2 designer
     profiles (Botocy, Prestige, Glotto, Maru, SER CONSOLADO, Indecisive, Dihdah,
     Kanyo M Atelier)
-15. africa-laws.org / mondaq.com — Consumer Protection Act (2018 vs 1998 —
+15. africa-laws.org / mondaq.com / botswanalaws.com — Consumer Protection Act, 2018 (Act 5 of 2018), repealing Cap 42:07 (supersedes earlier 1998-vs-2018 source conflict;
     conflicting secondary sources)
 16. phytoafrica.com — Phytoafrica (marula/baobab/mafura bulk oils)
 17. Wikibooks — Cuisine of Botswana (seswaa, phane, morama origins)
