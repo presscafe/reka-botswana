@@ -164,6 +164,33 @@ Alcohol (KBL/St Louis) and therapeutic-claim lanes deliberately excluded.
 - Home canonical = site root; subpages get page-level canonicals
   (react-helmet nesting: inner wins) — verified in built output.
 
+## Deployment targets (2026-12, PR #3)
+
+- **Vercel (hobby/free)**: project `reka-botswana` (prj_7i3eZ8h7KJ4HO23gnF6ydQgxoGbW),
+  connected to presscafe/reka-botswana @ main; build `npm run build && npm run verify`,
+  install `npm ci --no-audit --no-fund`, output `public`, env NPM_CONFIG_OMIT=optional.
+  Free URL: https://reka-botswana-presscafes-projects.vercel.app
+  NOTE: auto-deploy on git push is DISABLED in project settings
+  (gitProviderOptions.createDeployments=disabled) — deploys are explicit via
+  `create_deployment` or the Vercel UI. `vercel.json` mirrors the Netlify
+  security-header set (Vercel ignores `_headers`/netlify.toml).
+  Node: Vercel warned engines `>=18` auto-upgrades; pinned to `>=18 <23`.
+  IMPORTANT: project env had NPM_CONFIG_OMIT=optional (copied from an early
+  netlify.toml draft) — it strips @parcel/watcher-linux-x64-glibc and lmdb
+  prebuilds, and `gatsby build` dies with
+  "No prebuild or local build of @parcel/watcher found". Removed from the
+  Vercel project env, netlify.toml and CI (PR #3). libvips is stubbed via
+  vendor/gatsby-sharp-stub — no optional-dependency omission is ever set.
+- **Netlify**: not auto-deployed (no account access); repo stays deploy-ready
+  (netlify.toml, _headers, _redirects). Connect the repo in Netlify UI to enable.
+- **GitHub Pages**: NOT deployed — site assets use root-absolute URLs
+  (/products/…, /static/…), which break under a project subpath
+  (presscafe.github.io/reka-botswana/); webpack bundles prefix correctly with
+  `--prefix-paths` but dozens of literal absolute URLs in JSX/JSON do not.
+  Doing it properly means routing every asset through a prefix helper.
+- `_headers` / `vercel.json` / `netlify.toml` are kept in sync manually —
+  update all three when adding a header.
+
 ## Verification status (as of commit)
 
 - `npm run build` passes (Gatsby 4, 32 HTML pages / 31 routes).

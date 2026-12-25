@@ -6,8 +6,9 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  # Skip optional native image pipeline (libvips) — not used by this build.
-  NPM_CONFIG_OMIT = "optional"
+  # NOTE: do NOT set NPM_CONFIG_OMIT=optional — it strips @parcel/watcher and
+  # lmdb prebuilds that `gatsby build` requires. libvips is already stubbed
+  # via file:vendor/gatsby-sharp-stub, so no native image pipeline is needed.
 
 # Security headers for all routes
 [[headers]]
