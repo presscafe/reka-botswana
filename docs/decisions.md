@@ -175,6 +175,12 @@ Alcohol (KBL/St Louis) and therapeutic-claim lanes deliberately excluded.
   `create_deployment` or the Vercel UI. `vercel.json` mirrors the Netlify
   security-header set (Vercel ignores `_headers`/netlify.toml).
   Node: Vercel warned engines `>=18` auto-upgrades; pinned to `>=18 <23`.
+  IMPORTANT: project env had NPM_CONFIG_OMIT=optional (copied from an early
+  netlify.toml draft) — it strips @parcel/watcher-linux-x64-glibc and lmdb
+  prebuilds, and `gatsby build` dies with
+  "No prebuild or local build of @parcel/watcher found". Removed from the
+  Vercel project env, netlify.toml and CI (PR #3). libvips is stubbed via
+  vendor/gatsby-sharp-stub — no optional-dependency omission is ever set.
 - **Netlify**: not auto-deployed (no account access); repo stays deploy-ready
   (netlify.toml, _headers, _redirects). Connect the repo in Netlify UI to enable.
 - **GitHub Pages**: NOT deployed — site assets use root-absolute URLs
