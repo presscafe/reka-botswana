@@ -2,7 +2,7 @@
   "name": "reka-botswana-web",
   "version": "1.0.0",
   "private": true,
-  "description": "Reka Botswana — the Made-in-Botswana marketplace and maker portfolio. Offline-first progressive web app.",
+  "description": "Reka Botswana \u2014 the Made-in-Botswana marketplace and maker portfolio. Offline-first progressive web app.",
   "author": "Reka Botswana",
   "keywords": [
     "botswana",
@@ -40,6 +40,6 @@
   },
   "license": "UNLICENSED",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18 <23"
   }
 }
